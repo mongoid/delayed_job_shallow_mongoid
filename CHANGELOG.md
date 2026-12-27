@@ -1,5 +1,8 @@
 ### 1.3.2 (Next)
 
+* [#25](https://github.com/mongoid/delayed_job_shallow_mongoid/pull/25): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#25](https://github.com/mongoid/delayed_job_shallow_mongoid/pull/25): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#25](https://github.com/mongoid/delayed_job_shallow_mongoid/pull/25): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 1.3.1 (2026-11-24)

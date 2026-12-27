@@ -13,6 +13,7 @@ config
 dblock
 DelayedJob
 DelayedJobShallowMongoidRelease
+Dependabot
 DocumentNotFound
 Doubrovkine
 Gemfile
@@ -41,6 +42,7 @@ RuboCop
 RubyGems
 Setext
 SHA
+SHAs
 TestModel
 txt
 worktree

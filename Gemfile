@@ -14,7 +14,7 @@ gem 'activesupport', rails_version
 if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new('3.1')
   gem 'danger', '~> 9.0'
   gem 'danger-changelog', '~> 0.10'
-  gem 'danger-pr-comment', '~> 0.3'
+  gem 'danger-pr-comment', '~> 0.4'
 end
 
 gem 'rake', '~> 13.0'
@@ -31,6 +31,6 @@ group :development, :test do
     gem 'rubocop-rake', '~> 0.7', require: false
     gem 'rubocop-spellcheck', '~> 0.2', require: false
     gem 'rubocop-yaml', '~> 0.1.0', require: false
-    gem 'ruby-gem-release', '0.9.0', require: false
+    gem 'ruby-gem-release', '0.12.0', require: false
   end
 end
